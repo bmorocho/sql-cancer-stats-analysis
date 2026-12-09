@@ -21,6 +21,7 @@ SQL analysis of U.S. cancer incidence data obtained from CDC WONDER. This projec
 ---
 
 ## Repository Structure
+```
 sql-cancer-stats-analysis/
   README.md
   data_cleaning/
@@ -36,6 +37,7 @@ sql-cancer-stats-analysis/
     04_top_3_states_by_cancer_type.sql
     05_states_above_avg_case_count.sql
     06_dense_rank_states_by_cancer_count.sql
+```
 
 ---
 
